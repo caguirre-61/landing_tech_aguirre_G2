@@ -1,0 +1,14 @@
+.dashboard{
+    width: auto;
+    height: auto;
+    padding: 20px;
+    background-color: darkslategray;
+}
+.logo{
+ height: 50px;
+  width: 50px;
+}
+.main-nav{
+    padding:0cqb 10px 10px 0 10px;
+    align-items: center;
+}
